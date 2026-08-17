@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: Physics-Anchored Discovery of Trustworthy Pathloss Models
+message: If you use this software, please cite the accompanying paper.
+type: software
+authors:
+  - given-names: Xi
+    family-names: Chu
+  - given-names: Ke
+    family-names: Guan
+repository-code: "https://github.com/XiChu2333/physics-anchored-pathloss"
+license: MIT
+keywords:
+  - pathloss modeling
+  - symbolic regression
+  - Kolmogorov-Arnold networks
+  - model discovery
+  - trustworthy machine learning
