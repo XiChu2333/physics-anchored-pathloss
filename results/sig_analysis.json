@@ -1,0 +1,63 @@
+{
+  "indoor_strict": {
+    "n": 10,
+    "k_canonical": 10,
+    "k_short": 8,
+    "dist": {
+      "nfnw[log,pow]": 3,
+      "c+nfnw[inv,pow]+nw[inv,pow]": 1,
+      "c+nf[inv]+nfnw[inv]+nw[lin]": 1,
+      "c+nf[inv]+nf[log]+nf[pow]+nfnw[inv]+nfnw[lin]+nw[pow]": 1,
+      "c+nfnw[inv,log,pow]": 1,
+      "c+nf[inv]+nfnw[inv,pow]+nfnw[inv]": 1,
+      "nfnw[inv,log,pow]": 1,
+      "nfnw[inv,pow]+nw[inv,pow]+nw[inv]": 1
+    }
+  },
+  "indoor_flexible": {
+    "n": 10,
+    "k_canonical": 10,
+    "k_short": 10,
+    "dist": {
+      "c+dnf[inv]+nf[lin]": 1,
+      "nf[log]": 1,
+      "c+d[inv]+dnw[inv,pow]+nf[lin]+nfnw[pow]+nw[pow]": 1,
+      "dnf[inv,log,pow]+nw[lin]": 1,
+      "nf[log,pow]": 1,
+      "c+d[inv]+nf[lin]+nfnw[inv]": 1,
+      "c+d[inv]+dnw[inv]+nf[inv]+nf[lin]+nfnw[inv]": 1,
+      "c+nf[inv]": 1,
+      "dnf[inv,pow]+nf[lin]": 1,
+      "c+d[log]+nf[lin]+nw[lin]": 1
+    }
+  },
+  "outdoor_strict": {
+    "n": 10,
+    "k_canonical": 9,
+    "k_short": 9,
+    "dist": {
+      "c+hed[inv]+hed[inv]": 1,
+      "c+hed[inv,log]+hed[pow]": 1,
+      "hed[inv,log,pow]": 1,
+      "c+hed[inv]": 2,
+      "c+hed[inv,log]+hed[lin]": 1,
+      "c+hed[inv]+hed[lin]": 1,
+      "c+hed[lin]+hed[log]": 1,
+      "c+hed[log,pow]+hed[log]": 1,
+      "c+hed[lin]+hed[pow]+hed[pow]": 1
+    }
+  },
+  "outdoor_flexible": {
+    "n": 10,
+    "k_canonical": 7,
+    "k_short": 6,
+    "dist": {
+      "c+d[inv,log,pow]+d[inv,log]": 2,
+      "d[inv]": 3,
+      "c+d[inv,log]+dhed[inv,log]": 1,
+      "c+d[inv]": 2,
+      "d[inv]+d[lin]": 1,
+      "c+d[inv]+dhed[inv]": 1
+    }
+  }
+}

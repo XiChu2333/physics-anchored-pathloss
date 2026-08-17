@@ -1,0 +1,16 @@
+{
+  "sigma": 4.0,
+  "n_train": 500,
+  "seed": 1,
+  "r2_spline": 0.9642542600631714,
+  "r2_symbolic": 0.4305229187011719,
+  "formula": "-228.593*log10(5.545) - 80.602*log10(8.85 - 3.817*x_2) - 38.82*log10(26.413*log10(2.148*x_3 + 7.81) - 11.096) + 444.841",
+  "level": 1,
+  "has_trig": false,
+  "nested": true,
+  "n_log_f": 0,
+  "n_log_d": 2,
+  "mono_f": null,
+  "mono_d": 0.0,
+  "time_s": 32.8
+}

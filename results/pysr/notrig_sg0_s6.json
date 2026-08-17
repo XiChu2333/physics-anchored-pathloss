@@ -1,0 +1,17 @@
+{
+  "method": "pysr_notrig",
+  "sigma": 0.0,
+  "n_train": 1000,
+  "seed": 6,
+  "r2_symbolic": 0.9796420418803432,
+  "time_s": 27.1,
+  "formula": "-x0**4 + x1*29.796629 + x3 - 1.5901843*(x0 - exp(x2*(-1.4540707)))*(-x1 - 3.618389) + 175.96321",
+  "level": 1,
+  "has_trig": false,
+  "nested": false,
+  "n_log_f": 0,
+  "n_log_d": 0,
+  "mono_f": 0.7993333333333333,
+  "mono_d": 1.0,
+  "n_nodes": 26
+}

@@ -1,0 +1,7 @@
+dataset,method,n_units,n_distinct_structures,dominant_share,test_r2
+indoor,M0,50,30,0.280,0.7190
+indoor,M1,10,5,0.600,0.7192
+indoor,M2,30,1,1.000,0.6919
+outdoor,M0,50,24,0.160,0.0861
+outdoor,M1,9,6,0.333,0.0861
+outdoor,M2,30,4,0.700,0.0854

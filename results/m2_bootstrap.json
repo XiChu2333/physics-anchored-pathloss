@@ -1,0 +1,23 @@
+{
+  "indoor": {
+    "n_bootstrap": 30,
+    "n_distinct": 1,
+    "dominant": "MWF: a*nw + b*nf^((nf+2)/(nf+1)-c)",
+    "dominant_share": 1.0,
+    "dist": {
+      "MWF: a*nw + b*nf^((nf+2)/(nf+1)-c)": 30
+    }
+  },
+  "outdoor": {
+    "n_bootstrap": 30,
+    "n_distinct": 4,
+    "dominant": "zero",
+    "dominant_share": 0.7,
+    "dist": {
+      "zero": 21,
+      "a/hed": 3,
+      "a*log10(hed)": 4,
+      "a*hed": 2
+    }
+  }
+}

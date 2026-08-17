@@ -1,0 +1,16 @@
+{
+  "sigma": 4.0,
+  "n_train": 200,
+  "seed": 2,
+  "r2_spline": 0.8483084440231323,
+  "r2_symbolic": -0.0007566213607788086,
+  "formula": "161.225",
+  "level": 1,
+  "has_trig": false,
+  "nested": false,
+  "n_log_f": 0,
+  "n_log_d": 0,
+  "mono_f": null,
+  "mono_d": null,
+  "time_s": 20.2
+}

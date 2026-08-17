@@ -1,0 +1,17 @@
+{
+  "method": "pysr",
+  "sigma": 4.0,
+  "n_train": 1000,
+  "seed": 2,
+  "r2_symbolic": 0.9611742371059715,
+  "time_s": 26.9,
+  "formula": "x3 + (0.837578951238917*x0 + 2*log(x2 + 1.7325864))*(x1 + 7.0949507) + (x1 + 12.514134)**2",
+  "level": 2,
+  "has_trig": false,
+  "nested": false,
+  "n_log_f": 0,
+  "n_log_d": 1,
+  "mono_f": 1.0,
+  "mono_d": 0.984,
+  "n_nodes": 21
+}

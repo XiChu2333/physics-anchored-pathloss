@@ -1,0 +1,151 @@
+{
+  "indoor": {
+    "k_single": 30,
+    "n_runs": 50,
+    "k_consensus": 5,
+    "n_trials": 10,
+    "trials": [
+      {
+        "structure": "nfnw[log,pow]",
+        "votes": 1,
+        "n": 5,
+        "R2": 0.7265522350284404,
+        "MAE": 6.70832448217248
+      },
+      {
+        "structure": "nfnw[log,pow]",
+        "votes": 2,
+        "n": 5,
+        "R2": 0.7207985781324389,
+        "MAE": 6.739927434198594
+      },
+      {
+        "structure": "nfnw[log,pow]",
+        "votes": 3,
+        "n": 5,
+        "R2": 0.7232788162646379,
+        "MAE": 6.711787810697832
+      },
+      {
+        "structure": "nf[inv]+nf[lin]+nfnw[inv,pow]+nw[lin]",
+        "votes": 1,
+        "n": 5,
+        "R2": 0.7102293253659547,
+        "MAE": 6.959514666407118
+      },
+      {
+        "structure": "nfnw[log,pow]",
+        "votes": 1,
+        "n": 5,
+        "R2": 0.7273130245417891,
+        "MAE": 6.67215964681424
+      },
+      {
+        "structure": "nfnw[log,pow]",
+        "votes": 3,
+        "n": 5,
+        "R2": 0.7233258976757999,
+        "MAE": 6.8488668446434176
+      },
+      {
+        "structure": "c+nf[inv]+nf[lin]+nfnw[inv,pow]+nfnw[inv]+nw[lin]",
+        "votes": 2,
+        "n": 5,
+        "R2": 0.7234680375225391,
+        "MAE": 6.860037337320386
+      },
+      {
+        "structure": "c+nf[lin]+nfnw[lin]+nfnw[pow]+nw[lin]+nw[pow]",
+        "votes": 1,
+        "n": 5,
+        "R2": 0.7033460223823829,
+        "MAE": 7.016216751420105
+      },
+      {
+        "structure": "nfnw[log,pow]",
+        "votes": 2,
+        "n": 5,
+        "R2": 0.7199092929237358,
+        "MAE": 6.754331861170745
+      },
+      {
+        "structure": "nfnw[log,pow]+nw[lin]",
+        "votes": 1,
+        "n": 5,
+        "R2": 0.7139632378689618,
+        "MAE": 6.884663986142288
+      }
+    ]
+  },
+  "outdoor": {
+    "k_single": 22,
+    "n_runs": 45,
+    "k_consensus": 6,
+    "n_trials": 9,
+    "trials": [
+      {
+        "structure": "c+hed[inv]+hed[inv]",
+        "votes": 1,
+        "n": 5,
+        "R2": 0.08611072069831971,
+        "MAE": 8.774262909307385
+      },
+      {
+        "structure": "c+hed[inv]+hed[lin]",
+        "votes": 1,
+        "n": 5,
+        "R2": 0.08610017197734143,
+        "MAE": 8.77442662962236
+      },
+      {
+        "structure": "c+hed[inv]",
+        "votes": 2,
+        "n": 5,
+        "R2": 0.0861037608615296,
+        "MAE": 8.774245035685531
+      },
+      {
+        "structure": "c+hed[lin]+hed[pow]",
+        "votes": 2,
+        "n": 5,
+        "R2": 0.08611470481086547,
+        "MAE": 8.774129317309427
+      },
+      {
+        "structure": "hed[inv]",
+        "votes": 1,
+        "n": 5,
+        "R2": 0.08612735405265148,
+        "MAE": 8.774150487344244
+      },
+      {
+        "structure": "c+hed[inv]",
+        "votes": 2,
+        "n": 5,
+        "R2": 0.08611199942464365,
+        "MAE": 8.774392299484123
+      },
+      {
+        "structure": "c+hed[inv]",
+        "votes": 1,
+        "n": 5,
+        "R2": 0.08610217224536976,
+        "MAE": 8.774475684158434
+      },
+      {
+        "structure": "c+hed[lin]+hed[pow]",
+        "votes": 1,
+        "n": 5,
+        "R2": 0.08610633237838439,
+        "MAE": 8.77420503058862
+      },
+      {
+        "structure": "c+hed[inv,pow]",
+        "votes": 2,
+        "n": 5,
+        "R2": 0.08611201589828132,
+        "MAE": 8.774074603869414
+      }
+    ]
+  }
+}

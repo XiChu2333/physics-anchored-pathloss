@@ -1,0 +1,88 @@
+{
+  "indoor": {
+    "dataset": "indoor",
+    "method": "M2_templates",
+    "structure": "MWF: a*nw + b*nf^((nf+2)/(nf+1)-c)",
+    "params": [
+      0.752,
+      -6.0299,
+      3.6493
+    ],
+    "PL0": 38.1,
+    "b": 41.34,
+    "n_exponent": 4.134,
+    "R2": 0.6918955261675332,
+    "MAE": 7.1235410014026055,
+    "cv_ranking": [
+      [
+        "MWF: a*nw + b*nf^((nf+2)/(nf+1)-c)",
+        66.817
+      ],
+      [
+        "a*nw + b*nf + c*nw*nf",
+        70.041
+      ],
+      [
+        "a*nf",
+        70.47
+      ],
+      [
+        "a*nw",
+        70.698
+      ],
+      [
+        "zero",
+        70.725
+      ],
+      [
+        "a*nw + b*nf",
+        70.762
+      ],
+      [
+        "a*log(1+nw) + b*log(1+nf)",
+        71.053
+      ],
+      [
+        "a*nw + b*log(1+nf)",
+        71.131
+      ]
+    ]
+  },
+  "outdoor": {
+    "dataset": "outdoor",
+    "method": "M2_templates",
+    "structure": "zero",
+    "params": [],
+    "PL0": 47.85,
+    "b": 28.47,
+    "n_exponent": 2.847,
+    "R2": 0.08536456101946377,
+    "MAE": 8.789058651075946,
+    "cv_ranking": [
+      [
+        "zero",
+        97.096
+      ],
+      [
+        "a*sqrt(hed)",
+        97.291
+      ],
+      [
+        "a*hed",
+        97.342
+      ],
+      [
+        "a/hed",
+        97.382
+      ],
+      [
+        "a*log10(hed)",
+        97.396
+      ],
+      [
+        "a*log10(hed) + b*hed",
+        97.64
+      ]
+    ]
+  }
+}

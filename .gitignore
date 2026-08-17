@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv*/
+data/
+model/
+logs/
+*.log
+*.aux
+*.out
+*.synctex.gz
+.DS_Store
+paper/

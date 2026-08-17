@@ -1,0 +1,38 @@
+{
+  "sigma": 4.0,
+  "n_train": 1000,
+  "backbone": "full",
+  "seed": 0,
+  "backbone_coef": {
+    "c0": -147.938,
+    "c1(log f)": 20.04,
+    "c2(n·log d)": 9.965
+  },
+  "selected": "a*X",
+  "tpl_coef": [
+    1.0337
+  ],
+  "R2": 0.9842705846036155,
+  "recovered": true,
+  "boot_distinct": 5,
+  "boot_dominant": "a*X",
+  "boot_share": 0.8,
+  "cv_ranking": [
+    [
+      "a*X",
+      15.788
+    ],
+    [
+      "a*X + b*n",
+      15.793
+    ],
+    [
+      "a*n*log10(d) + b*X",
+      15.803
+    ],
+    [
+      "a*n*log10(d) + b*log10(d) + c*X",
+      15.811
+    ]
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "dataset": "indoor",
+  "variant": "strict",
+  "seed": 31,
+  "PL0": 38.095,
+  "b": 41.341,
+  "n_exponent": 4.134,
+  "r2_backbone_only": 0.6845091433859509,
+  "pareto_selected_index": 11,
+  "pareto_size": 12,
+  "MAE": 6.879528857822814,
+  "MSE": 71.79388605300429,
+  "MAPE": 7.090192313678847,
+  "R2": 0.7152530373671951,
+  "time_s": 22.9,
+  "formula": "38.10 + 41.34*log10(d) + [log(-75077*nw/40000 + (nf - 12280307/12500000)**2 + 75077*nw**2/(40000*nf))]",
+  "g_expr": "log(-1.876925*nw + (nf - 0.98242456)**2 + 1.876925*nw**2/nf)",
+  "has_trig": false,
+  "n_nodes": 28,
+  "mono_d": 1.0,
+  "contains_d": true,
+  "valid": true
+}

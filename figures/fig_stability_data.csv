@@ -1,0 +1,5 @@
+dataset,n_runs,n_distinct_structures,dominant_share,norm_entropy,invalid_share
+ci,42,13,0.190,0.649,0.143
+abg,21,16,0.143,0.883,0.571
+indoor,20,2,0.850,0.141,1.000
+outdoor,20,1,1.000,0.000,1.000

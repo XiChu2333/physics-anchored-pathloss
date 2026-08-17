@@ -1,0 +1,23 @@
+{
+  "dataset": "outdoor",
+  "variant": "strict",
+  "seed": 12,
+  "PL0": 47.851,
+  "b": 28.466,
+  "n_exponent": 2.847,
+  "r2_backbone_only": 0.08536456101946377,
+  "pareto_selected_index": 5,
+  "pareto_size": 6,
+  "MAE": 8.774466413951082,
+  "MSE": 120.59017167609719,
+  "MAPE": 8.618490512014256,
+  "R2": 0.08610223694448771,
+  "time_s": 19.8,
+  "formula": "47.85 + 28.47*log10(d) + [22542937/200000000 - 8525303/(100000000*(hed - 5911093/5000000))]",
+  "g_expr": "0.112714685 - 0.08525303/(hed - 1.1822186)",
+  "has_trig": false,
+  "n_nodes": 17,
+  "mono_d": 1.0,
+  "contains_d": true,
+  "valid": true
+}

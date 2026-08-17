@@ -1,0 +1,9 @@
+{
+  "sigma": 0.0,
+  "n_train": 1000,
+  "seed": 16,
+  "r2_spline": 0.9968013763427734,
+  "error": "ValueError('Input contains NaN.')",
+  "level": 1,
+  "time_s": 70.4
+}

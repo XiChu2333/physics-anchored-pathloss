@@ -1,0 +1,17 @@
+{
+  "method": "pysr",
+  "sigma": 12.0,
+  "n_train": 1000,
+  "seed": 18,
+  "r2_symbolic": 0.8182677983969563,
+  "time_s": 32.6,
+  "formula": "(x1 + 6.4820414)*(x0 + x2 + x2 + cos(x2) + 24.437225)",
+  "level": 1,
+  "has_trig": true,
+  "nested": false,
+  "n_log_f": 0,
+  "n_log_d": 0,
+  "mono_f": 1.0,
+  "mono_d": 1.0,
+  "n_nodes": 12
+}

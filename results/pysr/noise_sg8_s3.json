@@ -1,0 +1,17 @@
+{
+  "method": "pysr",
+  "sigma": 8.0,
+  "n_train": 1000,
+  "seed": 3,
+  "r2_symbolic": 0.8552737109863611,
+  "time_s": 29.2,
+  "formula": "(x1 + sqrt(x0 + 3.5156329) + sin(x2 + 0.71155936) + 10.376019)**2",
+  "level": 1,
+  "has_trig": true,
+  "nested": false,
+  "n_log_f": 0,
+  "n_log_d": 0,
+  "mono_f": 1.0,
+  "mono_d": 0.738,
+  "n_nodes": 14
+}

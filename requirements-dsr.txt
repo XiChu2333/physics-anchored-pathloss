@@ -1,0 +1,5 @@
+# Install into a SEPARATE environment; conflicts with requirements-kan.txt.
+numpy<1.24
+cython<3
+openpyxl
+# then: pip install -e <clone of github.com/cfortuna/deep-symbolic-optimization>/dso

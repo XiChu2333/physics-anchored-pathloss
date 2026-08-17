@@ -1,0 +1,11 @@
+pykan==0.2.8
+torch>=2.5
+numpy>=1.26
+scipy
+scikit-learn
+sympy
+pandas
+openpyxl
+matplotlib
+tqdm
+pyyaml
